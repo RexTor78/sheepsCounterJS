@@ -1,8 +1,8 @@
-#  🐑 ** CountSheeps – JavaScript Function **
+#  🐑 **CountSheeps – JavaScript Function**
 
 Este proyecto contiene una función en JavaScript llamada countSheeps, cuyo objetivo es contar cuántas ovejas (true) existen dentro de un array booleano. Si no se encuentra ninguna, muestra un mensaje indicando que los lobos se las han comido.
 
-#  📌 ** Descripción **
+#  📌 **Descripción**
 
 La función countSheeps(list) recibe un array compuesto por valores booleanos (true y false):
 
